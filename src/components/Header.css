@@ -1,0 +1,48 @@
+:root {
+    --header-h: 70px;
+}
+nav{
+    position: sticky; top: 0;
+    top:0; left:0; 
+    width: 100%;  
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    /* max-width: 1450px; */
+    height: 70px;
+    /* margin: auto; */
+    padding: 0px 10px;
+    font-size: 20px;
+    /* border-bottom: 1px solid black; */
+    background: #0876fc;
+
+}
+
+span{
+    cursor: pointer;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.theme-btn {
+    background: transparent;
+    border: none;
+    color: inherit;
+    cursor: pointer;
+    padding: 8px;                 /* สำคัญ: ต้องมี padding ถึงจะเห็นพื้นหลัง */
+    border-radius: 8px;           /* หรือ 50% ถ้าอยากเป็นวงกลม */
+    
+}
+.menu-btn:hover,
+.theme-btn:hover {
+    background: rgba(255,255,255,0.12);  /* สีเทาโปร่ง */
+}
